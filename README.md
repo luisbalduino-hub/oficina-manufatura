@@ -4,14 +4,9 @@ Sistema de linha de comando (Python) com banco PostgreSQL para controlar peças,
 fabricação e o estoque de matéria-prima de uma oficina / equipe de projeto.
 
 **Disciplina:** Tópicos em Bancos de Dados e Engenharia de Software (UFSCar)
+**Nosso trio:** _[nome do integrante 1]_, _[nome do integrante 2]_ e _[nome do integrante 3]_
 
-**Integrantes:**
-
-Bernardo Orsi - RA:
-
-Luis Felipe Rodrigues Balduino da Silva - RA: 828544
-
-Otávio Seghessi - RA: 
+**Repositório do projeto:** [oficina-manufatura no GitHub](https://github.com/luisbalduino-hub/oficina-manufatura)
 
 ## Funcionalidades
 - Cadastro de setores/subsistemas, operadores/membros, peças e materiais
@@ -32,16 +27,16 @@ Otávio Seghessi - RA:
 
 | Item | Versão |
 |---|---|
-| Sistema operacional | _Windows 11 24H2_ |
-| PostgreSQL |16.16 (psql (PostgreSQL) 16.16) |
-| Python | 3.15.2 (Python 3.15.2) |
+| Sistema operacional | _ex.: Windows 11 23H2 ou Ubuntu 24.04_ |
+| PostgreSQL | _ex.: 16.x (`psql --version`)_ |
+| Python | _ex.: 3.12 (`python --version`)_ |
 | psycopg2-binary / python-dotenv | conforme `requirements.txt` |
 
 ## Como executar (do zero)
 
 ### 1. Obter o projeto
 ```bash
-git clone <URL-DO-REPOSITORIO>
+git clone https://github.com/luisbalduino-hub/oficina-manufatura.git
 cd oficina-manufatura
 ```
 
