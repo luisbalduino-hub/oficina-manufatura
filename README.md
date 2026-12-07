@@ -4,7 +4,10 @@ Sistema de linha de comando (Python) com banco PostgreSQL para controlar peças,
 fabricação e o estoque de matéria-prima de uma oficina / equipe de projeto.
 
 **Disciplina:** Tópicos em Bancos de Dados e Engenharia de Software (UFSCar)
-**Integrantes:** _preencher os 3 nomes_
+**Integrantes:**
+Bernardo Orsi - RA:
+Luis Felipe Rodrigues Balduino da Silva - RA: 828544
+Otávio Seghessi - RA: 
 
 ## Funcionalidades
 - Cadastro de setores/subsistemas, operadores/membros, peças e materiais
@@ -25,9 +28,9 @@ fabricação e o estoque de matéria-prima de uma oficina / equipe de projeto.
 
 | Item | Versão |
 |---|---|
-| Sistema operacional | _ex.: Windows 11 23H2 ou Ubuntu 24.04_ |
-| PostgreSQL | _ex.: 16.x (`psql --version`)_ |
-| Python | _ex.: 3.12 (`python --version`)_ |
+| Sistema operacional | _Windows 11 24H2_ |
+| PostgreSQL |16.16 (psql (PostgreSQL) 16.16) |
+| Python | 3.15.2 (Python 3.15.2) |
 | psycopg2-binary / python-dotenv | conforme `requirements.txt` |
 
 ## Como executar (do zero)
