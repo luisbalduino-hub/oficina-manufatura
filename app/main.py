@@ -222,28 +222,38 @@ def abrir_ordem():
     print(f"Ordem {id_ordem} aberta.")
 
 
-def _mudar_status(novo_status, mensagem):
-    listar_fila()
+def _mudar_status(novo_status, status_permitidos, mensagem):
+    """Lista só as ordens que podem receber a mudança e aplica o novo status."""
+    mostrar("SELECT * FROM vw_fila_ordens WHERE status = ANY(%s) ORDER BY id_ordem",
+            (list(status_permitidos),),
+            vazio=f"Não há ordens com status {' ou '.join(status_permitidos)}.")
     id_ordem = ler_int("ID da ordem: ")
     with transacao() as cur:
-        cur.execute("UPDATE ordem_fabricacao SET status = %s WHERE id_ordem = %s",
-                    (novo_status, id_ordem))
-        if cur.rowcount == 0:
+        cur.execute("SELECT status FROM ordem_fabricacao WHERE id_ordem = %s FOR UPDATE",
+                    (id_ordem,))
+        linha = cur.fetchone()
+        if linha is None:
             print("Ordem não encontrada.")
             return
+        if linha[0] == novo_status:
+            print(f"A ordem {id_ordem} já está {novo_status}. Nada foi alterado.")
+            return
+        cur.execute("UPDATE ordem_fabricacao SET status = %s WHERE id_ordem = %s",
+                    (novo_status, id_ordem))
     print(mensagem)
 
 
 def iniciar_ordem():
-    _mudar_status("EM_PRODUCAO", "Ordem iniciada (data de início registrada).")
+    _mudar_status("EM_PRODUCAO", ["ABERTA"], "Ordem iniciada (data de início registrada).")
 
 
 def concluir_ordem():
-    _mudar_status("CONCLUIDA", "Ordem concluída: data registrada e estoque baixado.")
+    _mudar_status("CONCLUIDA", ["EM_PRODUCAO"],
+                  "Ordem concluída: data registrada e estoque baixado.")
 
 
 def cancelar_ordem():
-    _mudar_status("CANCELADA", "Ordem cancelada.")
+    _mudar_status("CANCELADA", ["ABERTA", "EM_PRODUCAO"], "Ordem cancelada.")
 
 
 def listar_fila():

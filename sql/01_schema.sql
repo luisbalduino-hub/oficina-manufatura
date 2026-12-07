@@ -86,7 +86,7 @@ SELECT o.id_ordem,
        o.data_inicio,
        o.data_conclusao,
        CASE WHEN o.data_conclusao IS NOT NULL
-            THEN o.data_conclusao - o.data_inicio
+            THEN date_trunc('second', o.data_conclusao - o.data_inicio)
        END             AS tempo_fabricacao
 FROM ordem_fabricacao o
 JOIN peca p              ON p.id_peca = o.id_peca
