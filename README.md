@@ -28,9 +28,9 @@ fabricação e o estoque de matéria-prima de uma oficina / equipe de projeto.
 
 | Item | Versão |
 |---|---|
-| Sistema operacional | Windows 11 PREENCHER_VERSAO (confirme com `winver`) |
-| PostgreSQL | 16.16 (`psql --version`) |
-| Python | 3.15.2 (`python --version`) |
+| Sistema operacional | Windows 11 24H2 |
+| PostgreSQL | 16.16 |
+| Python | 3.15.2 |
 | psycopg2-binary / python-dotenv | conforme `requirements.txt` |
 
 ## Pré-requisitos
