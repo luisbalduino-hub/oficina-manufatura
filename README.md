@@ -3,8 +3,9 @@
 Sistema de linha de comando (Python) com banco PostgreSQL para controlar peças, ordens de
 fabricação e o estoque de matéria-prima de uma oficina / equipe de projeto.
 
-**Disciplina:** Tópicos em Bancos de Dados e Engenharia de Software (UFSCar)\
-**Nosso trio:** 
+**Disciplina:** Tópicos em Bancos de Dados e Engenharia de Software (UFSCar - 2026)
+
+**Grupo:** 
 - Bernardo Orsi Jacyntho 
 - Luis Felipe Rodrigues Balduino da Silva
 - Otávio Seghessi Antonio
