@@ -27,7 +27,6 @@ fabricação e o estoque de matéria-prima de uma oficina / equipe de projeto.
 5. Só se abre ordem para peça ativa; ordens finalizadas não mudam de status.
 
 ## Ambiente de desenvolvimento e testes
-> Preencher com os dados reais da sua máquina antes de entregar.
 
 | Item | Versão |
 |---|---|
