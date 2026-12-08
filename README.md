@@ -4,9 +4,9 @@ Sistema de linha de comando (Python) com banco PostgreSQL para controlar peças,
 fabricação e o estoque de matéria-prima de uma oficina / equipe de projeto.
 
 **Disciplina:** Tópicos em Bancos de Dados e Engenharia de Software (UFSCar)\
-**Nosso trio:** [nome do integrante 1]\ 
-Luis Felipe Rodrigues Balduino da Silva\ 
-Otávio Seghessi Antonio\
+**Nosso trio:** [nome do integrante 1] 
+Luis Felipe Rodrigues Balduino da Silva
+Otávio Seghessi Antonio
 
 **Repositório do projeto:** [oficina-manufatura no GitHub](https://github.com/luisbalduino-hub/oficina-manufatura)
 
