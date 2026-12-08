@@ -6,9 +6,9 @@ fabricação e o estoque de matéria-prima de uma oficina / equipe de projeto.
 **Disciplina:** Tópicos em Bancos de Dados e Engenharia de Software (UFSCar - 2026.2)
 
 **Grupo:** 
-- Bernardo Orsi Jacyntho - RA:820573
-- Luis Felipe Rodrigues Balduino da Silva - RA:828544
-- Otávio Seghessi Antonio - RA:821646
+- Bernardo Orsi Jacyntho - RA: 820573
+- Luis Felipe Rodrigues Balduino da Silva - RA: 828544
+- Otávio Seghessi Antonio - RA: 821646
 
 ## Funcionalidades
 - Cadastro de setores/subsistemas, operadores/membros, peças e materiais
