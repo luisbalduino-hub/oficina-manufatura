@@ -8,7 +8,7 @@ fabricação e o estoque de matéria-prima de uma oficina / equipe de projeto.
 **Grupo:** 
 - Bernardo Orsi Jacyntho - RA:820573
 - Luis Felipe Rodrigues Balduino da Silva - RA:828544
-- Otávio Seghessi Antonio - RA:
+- Otávio Seghessi Antonio - RA:821646
 
 ## Funcionalidades
 - Cadastro de setores/subsistemas, operadores/membros, peças e materiais
